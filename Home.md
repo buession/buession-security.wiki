@@ -1,5 +1,3 @@
-# Buession Security
-
 基于 Pac4j、Shiro、Spring Security 和极验的安全类库，封装了多种密码加密方式。
 
 [![Build Status](https://travis-ci.org/buession/buession-security.svg?branch=master)](https://travis-ci.org/buession/buession-security)
