@@ -17,8 +17,13 @@
 
 ## Maven
 
-- https://search.maven.org/search?q=g:com.buession.security
-- https://mvnrepository.com/search?q=com.buession.security
+- [https://search.maven.org/search?q=g:com.buession.security](https://search.maven.org/search?q=g:com.buession.security)
+- [https://mvnrepository.com/search?q=com.buession.security](https://mvnrepository.com/search?q=com.buession.security)
+
+## Documentation
+
+- 参考文档 [https://security.buession.com/](https://security.buession.com/)
+- API Reference [https://security.buession.com/doc/](https://security.buession.com/doc/)
 
 ## License
 
